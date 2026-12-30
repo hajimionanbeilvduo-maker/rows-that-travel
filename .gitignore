@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+.local-run-*/
+.excel-check-*/
+rebuilt/
+examples/
+*.csv
+*.xlsx
+

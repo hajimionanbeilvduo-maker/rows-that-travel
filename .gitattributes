@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.v5 binary
+*.png binary
+proof/receipts/*.json -text
+proof/policy.json -text
+
