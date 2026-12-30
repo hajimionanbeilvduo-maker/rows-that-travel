@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="@@LANG">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Rows That Travel</title>
+<style>
+*{box-sizing:border-box}body{--ink:#112d39;--sub:#4d6471;--teal:#046858;--orange:#a54b14;--line:#ccd9db;--hint:#e4f5ee;margin:0;background:#f1f5f4;color:var(--ink);font:15px/1.55 "Segoe UI","Microsoft YaHei",system-ui,sans-serif}
+main,.mast{width:min(1120px,92%);margin:auto}header{border-bottom:1px solid var(--line);background:#fff}
+.mast,.brand,.control,.hrow,.surface footer,.result-title,.receipt-line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.mast{height:65px}.brand{justify-content:start;letter-spacing:-.5px;font-size:19px;font-weight:720}.mark{width:32px;height:32px;background:var(--ink);border-radius:9px;padding:5px}.control{font-size:13px;color:var(--sub)}.dot{display:inline-block;width:7px;height:7px;margin:0 6px 2px 0;border-radius:50%;background:#0e8a71}
+button,select{font:inherit;font-weight:600;color:var(--ink);background:#fff;border:1px solid #bbcfd0;border-radius:8px;cursor:pointer;padding:9px 14px;max-width:100%}
+button:focus-visible,select:focus-visible{outline:3px solid #f4a759;outline-offset:2px}button:hover,select:hover{border-color:var(--teal)}#lang{font-size:13px;padding:5px 12px}.intro{padding:31px 0 20px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3.5vw,38px);line-height:1.2;letter-spacing:-1px;font-weight:730}h2{font-size:20px;line-height:1.35;font-weight:700}h3{font-weight:650;font-size:16px}.intro p{max-width:960px;margin-top:11px;color:var(--sub);font-size:16px}
+.chooser{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 15px;align-items:center}.chooser button,.chooser select{font-size:14px}.chooser select{margin-left:auto;min-width:206px;max-width:100%}
+button[aria-pressed=true],.chooser select.more{background:var(--ink);color:#fff;border-color:var(--ink)}
+main{padding-bottom:25px}.layout{display:grid;grid-template-columns:minmax(0,1.57fr) minmax(295px,1fr);gap:15px}
+.surface,.outcome,.trace{background:white;border:1px solid var(--line);border-radius:15px;padding:23px;min-width:0}
+.eyebrow{font-size:12px;color:var(--sub);font-weight:650;text-transform:uppercase;letter-spacing:1px;margin-bottom:5px}
+.switch{display:flex;border-radius:8px;background:#eaf0f1;padding:3px;gap:2px}.switch button{font-size:13px;padding:6px 10px;background:transparent;border:1px solid transparent;color:var(--sub)}
+.switch button[aria-pressed=true]{background:white;border-color:#c5d2d3;color:var(--ink);box-shadow:0 1px 3px #20353f10}
+.hrow{margin:0 0 17px}.gridbox{border:1px solid var(--line);border-radius:9px;overflow:auto}.gridbox table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{padding:9px 12px;border-right:1px solid #dde6e6;border-bottom:1px solid #dde6e6}
+thead th{background:#e9efef;font-size:13px;color:#435761;font-weight:650}th:last-child,td:last-child{border-right:none}
+tbody tr:last-child td{border-bottom:none}td:first-child,th:first-child{background:#f6f8f8;width:42px;text-align:center;font-size:13px;color:#64777e}
+tr.occluded td,td.extra,th.extra{background:#ffefd5;color:#843e11}td.q,th.q{text-align:right}td.shipment{font:14px Consolas,"Courier New",monospace}.ship{display:inline-block}
+.view-note{font-size:13px;min-height:46px;color:var(--sub);margin-top:13px}.surface footer{border-top:1px solid #e0e8e7;margin-top:7px;padding-top:13px;justify-content:flex-start;gap:30px}.stat{font-size:13px;color:var(--sub)}.stat b{display:block;font-size:25px;letter-spacing:-.6px;color:var(--ink);font-weight:680}.stat:last-child b{color:var(--orange)}
+.result-title{justify-content:flex-start;color:var(--teal)}.state{width:25px;height:25px;border-radius:50%;display:inline-grid;place-items:center;background:var(--hint);font-weight:800}
+.hold .result-title{color:var(--orange)}.hold .state{background:#ffefd5}.outcome p{margin-top:13px;color:#304b56;font-size:15px}.roster{border:1px solid #e1e8e8;border-radius:9px;background:#f6f9f9;margin:17px 0 12px;padding:12px 14px;font-size:14px}
+.roster .hrow{margin:3px 0;gap:3px;font-variant-numeric:tabular-nums}.roster .hrow b{font-weight:600}.roster .hrow span{font-family:Consolas,monospace}
+.bad{text-align:left;color:var(--orange);font-weight:650;font-size:14px}.primary{background:var(--teal);border-color:var(--teal);font-size:14px;color:#fff;padding:9px 13px;width:100%}.primary:disabled{background:#f2f4f4;color:#687880;border-color:#e3e9e8;cursor:default}
+.trace{margin-top:15px}.trace .hrow{margin-bottom:11px}.trace p{font-size:14px;color:var(--sub)}.trace select,.trace button{font-size:13px;padding:7px 10px}.receipt-line{justify-content:flex-start;gap:8px;margin-bottom:8px}.receipt-line label{font-size:14px}
+.chip{white-space:normal;background:var(--hint);color:var(--teal);font-weight:650;font-size:13px;display:inline-block;padding:6px 12px;border-radius:6px}.chip.no{background:#ffecd4;color:#8c410e}
+details{margin-top:11px;font-size:13px}summary{cursor:pointer;font-weight:600;color:#32535f}code,pre{overflow-wrap:anywhere;white-space:pre-wrap;font:13px/1.65 Consolas,"Courier New",monospace}pre{padding:12px;background:#eef3f4;border-radius:6px}body>main>footer{padding:15px 0 0;font-size:12px;color:var(--sub)}.caption{font-size:12px;color:var(--sub);margin-bottom:8px}.pill{border:1px solid #c9d9d9;color:#45626a;background:#f7fafa;border-radius:6px;padding:3px 8px;font-size:12px}
+@media(max-width:860px){.layout{grid-template-columns:1fr}.chooser select{margin-left:0}.surface footer{gap:24px}.intro{padding:22px 0 15px}.intro p{font-size:15px}}
+@media(max-width:590px){.mast{height:57px}.intro p{font-size:14px}.brand{font-size:16px}.mark{width:28px;height:28px}.control>span{display:none}.surface,.trace,.outcome{padding:16px}.chooser{display:grid;grid-template-columns:1fr 1fr;gap:5px}.chooser button,.chooser select{min-width:0;padding:9px 4px;font-size:13px;width:100%}.surface footer{justify-content:space-between;gap:8px}.stat{font-size:12px}.stat b{font-size:22px}.gridbox table{font-size:13px}td.shipment{font-size:13px}th,td{padding:8px 6px}th:first-child,td:first-child{width:30px}.surface .hrow{gap:10px;margin-bottom:13px}.switch button{padding:5px 9px}.chip{max-width:100%}.receipt-line>select{max-width:100%}}
+</style>
+</head>
+<body>
+<header><div class="mast"><div class="brand"><svg class="mark" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="4" fill="#f1fbfa" rx="1"/><rect x="2" y="10" width="11" height="4" fill="#f8b453" rx="1"/><path d="M15 12h7M19 9l3 3-3 3" stroke="#ffcb7c" stroke-width="1.6" fill="none"/><rect x="2" y="17" width="20" height="4" fill="#8ed4bf" rx="1"/></svg>Rows That Travel</div>
+<div class="control"><span><i class="dot"></i><span id="offline"></span></span><button id="lang"></button></div></div></header>
+<main>
+<section class="intro"><h1 id="headline"></h1><p id="intro"></p></section>
+<nav class="chooser" id="choices"><button data-name="filtered"></button><button data-name="manual"></button><button data-name="cropped"></button><select id="cases"></select></nav>
+<div class="layout">
+<section class="surface">
+<div class="hrow"><div><div class="eyebrow" id="file"></div><h2 id="tab"></h2></div>
+<div class="switch"><button id="onScreen"></button><button id="onDisk"></button></div></div>
+<div class="gridbox"><table><thead id="thead"></thead><tbody id="body"></tbody></table></div>
+<div class="view-note" id="storageNote"></div>
+<footer><div class="stat"><span id="shownText"></span><b id="shown"></b></div><div class="stat"><span id="storedText"></span><b id="stored"></b></div><div class="stat"><span id="hiddenText"></span><b id="hidden"></b></div></footer>
+</section>
+<section class="outcome" id="result" aria-live="polite">
+<div class="eyebrow" id="verdict"></div>
+<div class="result-title"><span class="state" id="signal"></span><h2 id="decision"></h2></div><p id="why"></p>
+<div class="roster"><div class="caption" id="rosterLabel"></div>
+<div class="hrow"><span>P-0012</span><b id="aQty"></b></div><div class="hrow"><span>P-0041</span><b id="bQty"></b></div>
+</div><button id="save" class="primary"></button><p class="bad" id="block"></p>
+</section>
+</div>
+<section class="trace">
+<div class="hrow"><h2 id="compare"></h2><span class="pill" id="count"></span></div>
+<div class="receipt-line"><label id="chooseLabel" for="receipt"></label><select id="receipt"></select><button id="swap"></button><span class="chip" id="status" role="status"></span></div>
+<p id="explain"></p><details id="detail"><summary id="detailTitle"></summary><pre id="details"></pre></details>
+</section>
+<footer id="foot"></footer>
+</main>
+<script>
+'use strict';
+const DATA=@@DATA;
+const PIN='@@PIN';
+const $=id=>document.getElementById(id);
+let zh=document.documentElement.lang==='zh', which='filtered', reveal=true, signed='filtered';
+const pick=(en,cn)=>zh?cn:en;
+const label=(id,en,cn)=>$(id).textContent=pick(en,cn);
+const book={
+ filtered:['Region filter','按地区筛选','A WEST row is still stored. The two EAST entries match the approval, so a separate CSV can go to review.','第 3 行的 31 件属于西区。东区两笔与核准清单完全相符，可以另生成一份 CSV 供复核。'],
+ manual:['Manually hidden','手动隐藏','The hidden row contains 31 more EAST units. Shipment P-0137 has no approval. Stop and reconcile the roster.','第 3 行的 31 件也属于东区。运单 P-0137 未列入核准清单，先查明原因。'],
+ cropped:['East rows only','仅东区记录','The two listed shipments agree with the roster. No hidden row was needed to reach 13.','两笔运单都在清单上，没有隐藏行，原始记录合计就是 13 件。'],
+ archive:['Hidden sheet','隐藏工作表','The named sheet matches, but a hidden sheet called Prior still contains a WEST shipment. Copy only the three approved fields.','当前页符合清单，隐藏的 Prior 工作表还存有一笔西区运单。只提取核准的三列。'],
+ notes:['Extra notes','额外备注列','The hidden fourth column contains internal notes. Only Shipment, Depot and Units belong in the review CSV.','第 4 列包含内部备注。新文件只保留运单、地区、数量三列。'],
+ stale:['Saved filter only','仅保存筛选条件','The saved filter requests EAST, yet the file does not mark any data row as hidden. Read the actual values.','保存的筛选条件写着东区，但文件没有标记任何隐藏行。按真实字段核对。'],
+ formula:['Formula result','公式缓存','A formula displays 5. The checker requires a literal integer. A cached result is insufficient.','星号标记的 5 来自公式缓存。核对规则要求原始整数，需补充数据。'],
+ replaced:['Replaced ID','运单号被替换','The total is 13. P-0042 has replaced the approved P-0041. Identifiers must match as well.','数量加起来是 13 件。P-0041 被换成 P-0042，运单不一致。'],
+ 'hidden-approved':['Hidden approved row','已批行被隐藏','Both approved shipments are stored, but one is hidden. Review the discrepancy before creating a copy.','清单中的两笔运单都在文件里，其中一笔被隐藏。先确认原因，再提取。'],
+ duplicate:['Repeated ID','运单号重复','P-0012 occurs twice. Hiding the duplicate leaves a plausible screen total. Never drop it silently.','P-0012 出现两次。隐藏重复行后屏幕合计符合预期，仍需人工核实。'],
+ unapplied:['Other depot visible','西区记录可见','WEST is visible and in storage. Only the two approved EAST rows belong in the new CSV.','西区货物仍可见。仅在独立核准清单里的两笔东区运单可以写入 CSV。'],
+ 'split-quantity':['Same total, new split','总数相同，分配不同','The IDs still match, but the figures changed from 8 and 5 to 7 and 6. A matching total is insufficient.','运单没变，数量从 8 和 5 变成 7 和 6。合计相等仍需停下核查。']
+};
+const names=Object.keys(book);
+function name(k){return book[k][zh?1:0]}
+function options(select,extra=false){
+ select.replaceChildren();
+ if(extra){const e=new Option(pick('9 more examples','其余 9 个例子'),'');e.disabled=true;select.add(e)}
+ names.slice(extra?3:0).forEach(k=>select.add(new Option(name(k),k)));
+}
+function draw(){
+ const v=DATA[which],r=v.record.result, hold=r.candidate==='HOLD';
+ document.documentElement.lang=zh?'zh':'en';
+ label('offline','12 fictional workbooks · Offline','12 份虚构工作簿 · 离线演示');
+ $('lang').textContent=pick('中文','English');
+ label('headline','Two views show 13 units. What travels with the file?','两张表都显示 13 件，发出去的内容一样吗？');
+ label('intro','The East depot needs two shipments. Compare the first two files, then switch between the visible rows and the rows saved in each file.','东区只需要两笔运单。切换前两个样例，对照「可见行」和「文件中的行」，看隐藏的 31 件到底属于谁。');
+ $('choices').setAttribute('aria-label',pick('Workbook samples','工作簿样例'));
+ document.querySelectorAll('[data-name]').forEach(b=>{b.textContent=name(b.dataset.name);b.setAttribute('aria-pressed',String(b.dataset.name===which))});
+ options($('cases'),true);$('cases').setAttribute('aria-label',pick('More samples','更多样例'));
+ $('cases').value=names.indexOf(which)<3?'':which;$('cases').classList.toggle('more',names.indexOf(which)>2);
+ $('file').textContent=which+'.xlsx';$('tab').textContent=pick('Dispatch sheet','发货记录');
+ label('onScreen','Unhidden','可见行');label('onDisk','Stored rows','文件中的行');
+ $('onScreen').setAttribute('aria-pressed',String(!reveal));$('onDisk').setAttribute('aria-pressed',String(reveal));
+ const extra=which==='notes'&&reveal;
+ const header=['#',pick('Shipment','运单号'),pick('Depot','地区'),pick('Units','件数')];if(extra) header.push(pick('Internal','内部备注'));
+ $('thead').replaceChildren();$('body').replaceChildren();
+ function row(head,cols,hid){
+  let tr=document.createElement('tr');
+  if(hid)tr.className='occluded';
+  cols.forEach((s,i)=>{const c=document.createElement(head?'th':'td');c.textContent=s;
+    if(i===3)c.className='q';if(i===1&&!head)c.className='shipment';if(i===4)c.className='extra';
+    tr.append(c)});
+  $(head?'thead':'body').append(tr)
+ }
+ row(true,header,false);
+ v.rows.filter(a=>reveal||!a[1]).forEach(([n,h,id,d,u,note])=>{
+  const line=[n,id,zh?(d==='EAST'?'东区':'西区'):d,u];
+  if(extra)line.push(zh?(n===2?'N4 月台':'联系前台'):note);
+  row(false,line,h)
+ });
+ let note=r.hidden?(reveal?pick('Amber marks a hidden source row. The stored values are still in the workbook.','橙色行已被隐藏，数据仍保存在原文件里。'):pick('Some rows have a hidden flag. Switch to Stored rows to see them.','部分行有隐藏标记，切换到「文件中的行」即可查看。')):
+   pick('The selected sheet has no rows marked hidden.','当前工作表没有标记为隐藏的行。');
+ if(which==='notes')note=pick('Column D is hidden in the original view.','原始视图中 D 列被隐藏。');
+ if(which==='archive')note=pick('The figures below cover Dispatch only. Another worksheet is hidden.','下方统计只含发货页，文件内另有一张隐藏的工作表。');
+ if(which==='formula')note=pick('* Cached value for =2+3. This demonstration never evaluates formulas.','* 公式 =2+3 的缓存值。演示不计算公式。');
+ $('storageNote').textContent=note;
+ label('shownText','Unhidden units','可见件数');label('storedText','Stored units','整页件数');label('hiddenText','Hidden units','隐藏件数');
+ const total=rows=>rows.reduce((s,x)=>s+parseInt(x[4]),0)+(which==='formula'?'*':'');
+ $('shown').textContent=total(v.rows.filter(x=>!x[1]));$('stored').textContent=total(v.rows);$('hidden').textContent=total(v.rows.filter(x=>x[1]));
+ label('verdict','Release decision','核对结果');$('result').classList.toggle('hold',hold);
+ $('signal').textContent=hold?'!':'✓';$('decision').textContent=hold?pick('Hold the extract','暂停提取'):pick('Review a new CSV','可生成 CSV 供复核');
+ $('why').textContent=book[which][zh?3:2];
+ label('rosterLabel','Independent approval · EAST','独立核准清单 · 东区');label('aQty','8 units','8 件');label('bQty','5 units','5 件');
+ $('save').disabled=hold;$('save').textContent=hold?pick('No CSV released','未生成 CSV'):pick('Download fictional CSV','下载虚构示例 CSV');
+ label('block','Keep the original workbook local.','原始工作簿始终留在本地。');
+ label('compare','Does the receipt belong to this file?','这份检索凭证对应当前文件吗？');
+ label('count','13 saved receipts · 4 rules','13 份已核验凭证 · 4 条规则');
+ label('chooseLabel','Use receipt from','选用凭证');options($('receipt'));$('receipt').value=signed;
+ label('detailTitle','Inspect evidence and replay commands','查看凭证摘要和复验命令');
+ label('foot','Static example from the Rows That Travel test suite. Numbers describe saved row flags. Excel can reapply filters on opening. No upload or live workbook access.','数据来自 Rows That Travel 的虚构测试。可见性按已保存的行标记展示，Excel 打开时可能重新应用筛选。页面不读取或上传你的文件。');
+ compare();
+}
+function compare(){
+ const v=DATA[which],r=DATA[signed], same=r.query.endsWith(' '+v.key);
+ $('status').className='chip'+(same?'':' no');
+ $('status').textContent=same?pick('Case matches','对应当前样例'):pick('Different case','样例不匹配');
+ $('swap').textContent=signed===which?pick('Try a mismatch','换一份试试'):pick('Restore match','恢复对应凭证');
+ $('explain').textContent=same?pick('The saved query matches the case fingerprint. Knolo checks what was retrieved. Separate tests check the rows. This page compares recorded results.','已保存的查询与样例指纹一致。Knolo 验证检索记录，独立测试核对表格内容。本页比对已验证的结果。'):pick('Both receipts passed their own verification. This one belongs to a different case. Reusing it here would misidentify the inputs.','两份凭证单独核验都通过，但所选凭证对应另一份样例，不能用来解释当前文件。');
+ $('details').textContent=['Workbook     '+which+'.xlsx','Case key     '+v.key,'Receipt      '+r.receipt,'Recorded key '+r.query.split(' ').at(-1),'Rule         '+r.topic,'Bundle       '+r.cite,'Pack         '+PIN,'','npm ci --ignore-scripts --no-audit --no-fund','npm test','npm run replay'].join('\n');
+}
+function choose(k){if(DATA[k]){which=k;signed=k;draw()}}
+document.querySelectorAll('[data-name]').forEach(b=>b.onclick=()=>choose(b.dataset.name));
+$('cases').onchange=e=>choose(e.target.value);$('onScreen').onclick=()=>{reveal=false;draw()};$('onDisk').onclick=()=>{reveal=true;draw()};
+$('lang').onclick=()=>{zh=!zh;draw()};
+$('receipt').onchange=e=>{signed=e.target.value;compare()};
+$('swap').onclick=()=>{signed=signed!==which?which:(which==='filtered'?'manual':'filtered');$('receipt').value=signed;compare()};
+$('save').onclick=()=>{
+ if(DATA[which].record.result.candidate!=='REVIEW_CSV')return;
+ const csv='Shipment,Depot,Units\r\nP-0012,EAST,8\r\nP-0041,EAST,5\r\n';
+ const link=document.createElement('a');link.download='EAST-example.csv';link.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));
+ link.click();setTimeout(()=>URL.revokeObjectURL(link.href),500);
+};
+draw();
+</script>
+</body>
+</html>
