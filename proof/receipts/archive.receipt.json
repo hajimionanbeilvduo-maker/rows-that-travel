@@ -1,0 +1,119 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+    "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": null,
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_18eb3549acac414e863977b7",
+    "createdAt": "2026-12-30T15:56:08.392Z",
+    "imageId": "dispatch",
+    "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+    "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc",
+    "caller": {
+      "agentId": "handoff-review",
+      "sessionId": "rows-that-travel"
+    },
+    "query": "what travels with unhidden rows in a filtered workbook 77b38bd5dc79b5eec4dac484a1a19bd4c46d13ae62afc32edfba9230bf27ffcf",
+    "match": "partial",
+    "hitCount": 1,
+    "durationMs": 7,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 1,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "travels",
+              "phrase": false
+            },
+            {
+              "text": "unhidden",
+              "phrase": false
+            },
+            {
+              "text": "rows",
+              "phrase": false
+            },
+            {
+              "text": "filtered",
+              "phrase": false
+            },
+            {
+              "text": "workbook",
+              "phrase": false
+            },
+            {
+              "text": "77b38bd5dc79b5eec4dac484a1a19bd4c46d13ae62afc32edfba9230bf27ffcf",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-1881e59c3d35ebd351fe8d2c86a5274de55d6be6bc972530abff919dde9824af",
+      "hits": [
+        {
+          "objectId": "sha256-7b1757ca6704034a54ad8b407914af40310528f8037a9e9538213ac7f773696c",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-f17ee3ddd1157f310d190f33b841f16fa89993c2a8456e64a3f95d44b18f7841"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-1881e59c3d35ebd351fe8d2c86a5274de55d6be6bc972530abff919dde9824af",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-7b1757ca6704034a54ad8b407914af40310528f8037a9e9538213ac7f773696c",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-5f49058243d3f01f7f3cc849f3a1989384f06fe5ff4380cd884bd51547d7be6b"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-7b1757ca6704034a54ad8b407914af40310528f8037a9e9538213ac7f773696c",
+        "start": 0,
+        "end": 1387
+      }
+    ],
+    "recordDigest": "sha256-b40c07ddbe58d7581c4a7be17dde263beb7b97ebdbe07f4d8fd01f9fb41a609e"
+  }
+}
