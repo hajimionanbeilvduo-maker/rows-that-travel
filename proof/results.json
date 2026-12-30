@@ -1,0 +1,648 @@
+{
+  "filtered": {
+    "topic": "view-state",
+    "hitId": "sha256-7b1757ca6704034a54ad8b407914af40310528f8037a9e9538213ac7f773696c",
+    "record": {
+      "case": "filtered",
+      "extract_sha256": "733059df4284435620dd5a178cb3903b2b38f3d914b56c92d752374f7912175a",
+      "result": {
+        "candidate": "REVIEW_CSV",
+        "changed": 0,
+        "csv_sha256": "733059df4284435620dd5a178cb3903b2b38f3d914b56c92d752374f7912175a",
+        "extra_columns": 0,
+        "hidden": 1,
+        "hidden_columns_with_headers": 0,
+        "hidden_sheets": 0,
+        "hidden_target": 0,
+        "linked_tables": 0,
+        "missing": 0,
+        "original": "DO_NOT_FORWARD",
+        "other_sheets": 0,
+        "output_rows": 2,
+        "output_units": 13,
+        "reason": "exact-match",
+        "sheet_filter": true,
+        "stored": 3,
+        "stored_units": 44,
+        "target_rows": 2,
+        "unexpected": 0,
+        "unhidden": 2,
+        "unhidden_units": 13
+      },
+      "roster_sha256": "7c7f682b6afc2d1cf034d2c242664c143412afa17cab8f19f37b955420369706",
+      "workbook_sha256": "273d055c7c76d0d653c01b510d96bc94d607e886b21b701be26ec38622e8ea03"
+    },
+    "verified": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_e9f2f07aaa80465c896a4c64",
+      "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+      "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-c80ca34ade630534f0818722742ea25903b73335f1514e145a7909559b9b6fa0",
+      "pack": {
+        "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+        "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc"
+      }
+    }
+  },
+  "manual": {
+    "topic": "view-state",
+    "hitId": "sha256-7b1757ca6704034a54ad8b407914af40310528f8037a9e9538213ac7f773696c",
+    "record": {
+      "case": "manual",
+      "extract_sha256": null,
+      "result": {
+        "candidate": "HOLD",
+        "changed": 0,
+        "extra_columns": 0,
+        "hidden": 1,
+        "hidden_columns_with_headers": 0,
+        "hidden_sheets": 0,
+        "hidden_target": 1,
+        "linked_tables": 0,
+        "missing": 0,
+        "original": "DO_NOT_FORWARD",
+        "other_sheets": 0,
+        "reason": "roster-mismatch",
+        "sheet_filter": false,
+        "stored": 3,
+        "stored_units": 44,
+        "target_rows": 3,
+        "unexpected": 1,
+        "unhidden": 2,
+        "unhidden_units": 13
+      },
+      "roster_sha256": "7c7f682b6afc2d1cf034d2c242664c143412afa17cab8f19f37b955420369706",
+      "workbook_sha256": "298eac979ecf4ce0e6bd45605afffffcba799f9feee40878f13a1c7ddcb6b5b5"
+    },
+    "verified": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_862f23b267ca40ecabb9f768",
+      "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+      "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-528a71e9ee49b0d742100911b08e085f35d305a782d183b45acd565a102bca4f",
+      "pack": {
+        "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+        "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc"
+      }
+    }
+  },
+  "cropped": {
+    "topic": "view-state",
+    "hitId": "sha256-7b1757ca6704034a54ad8b407914af40310528f8037a9e9538213ac7f773696c",
+    "record": {
+      "case": "cropped",
+      "extract_sha256": "733059df4284435620dd5a178cb3903b2b38f3d914b56c92d752374f7912175a",
+      "result": {
+        "candidate": "REVIEW_CSV",
+        "changed": 0,
+        "csv_sha256": "733059df4284435620dd5a178cb3903b2b38f3d914b56c92d752374f7912175a",
+        "extra_columns": 0,
+        "hidden": 0,
+        "hidden_columns_with_headers": 0,
+        "hidden_sheets": 0,
+        "hidden_target": 0,
+        "linked_tables": 0,
+        "missing": 0,
+        "original": "DO_NOT_FORWARD",
+        "other_sheets": 0,
+        "output_rows": 2,
+        "output_units": 13,
+        "reason": "exact-match",
+        "sheet_filter": false,
+        "stored": 2,
+        "stored_units": 13,
+        "target_rows": 2,
+        "unexpected": 0,
+        "unhidden": 2,
+        "unhidden_units": 13
+      },
+      "roster_sha256": "7c7f682b6afc2d1cf034d2c242664c143412afa17cab8f19f37b955420369706",
+      "workbook_sha256": "5e9a9ab08a30195ef96b13725014fb55c3fb5a64c1231d61c4acc29e1cd605c8"
+    },
+    "verified": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_c192c6cfa0514b17b4225747",
+      "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+      "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-4b3bbd9d60b465fdd0594009028e93583f5bb891047845d6b9e25af27e750c64",
+      "pack": {
+        "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+        "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc"
+      }
+    }
+  },
+  "archive": {
+    "topic": "view-state",
+    "hitId": "sha256-7b1757ca6704034a54ad8b407914af40310528f8037a9e9538213ac7f773696c",
+    "record": {
+      "case": "archive",
+      "extract_sha256": "733059df4284435620dd5a178cb3903b2b38f3d914b56c92d752374f7912175a",
+      "result": {
+        "candidate": "REVIEW_CSV",
+        "changed": 0,
+        "csv_sha256": "733059df4284435620dd5a178cb3903b2b38f3d914b56c92d752374f7912175a",
+        "extra_columns": 0,
+        "hidden": 0,
+        "hidden_columns_with_headers": 0,
+        "hidden_sheets": 1,
+        "hidden_target": 0,
+        "linked_tables": 0,
+        "missing": 0,
+        "original": "DO_NOT_FORWARD",
+        "other_sheets": 1,
+        "output_rows": 2,
+        "output_units": 13,
+        "reason": "exact-match",
+        "sheet_filter": false,
+        "stored": 2,
+        "stored_units": 13,
+        "target_rows": 2,
+        "unexpected": 0,
+        "unhidden": 2,
+        "unhidden_units": 13
+      },
+      "roster_sha256": "7c7f682b6afc2d1cf034d2c242664c143412afa17cab8f19f37b955420369706",
+      "workbook_sha256": "7beda30d2ff6d3d79e638cdd83e478c3e9400707284e150c3cb905e430154a8f"
+    },
+    "verified": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_18eb3549acac414e863977b7",
+      "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+      "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-383c0360773067385880e0a2345730a2ef9300593494f2df13d9cda855cb3d5e",
+      "pack": {
+        "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+        "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc"
+      }
+    }
+  },
+  "notes": {
+    "topic": "narrow-output",
+    "hitId": "sha256-e2465d9a700404454ea7a3cb56b0939a4d82a1ff0017c444303ac95c6c09997a",
+    "record": {
+      "case": "notes",
+      "extract_sha256": "733059df4284435620dd5a178cb3903b2b38f3d914b56c92d752374f7912175a",
+      "result": {
+        "candidate": "REVIEW_CSV",
+        "changed": 0,
+        "csv_sha256": "733059df4284435620dd5a178cb3903b2b38f3d914b56c92d752374f7912175a",
+        "extra_columns": 1,
+        "hidden": 0,
+        "hidden_columns_with_headers": 1,
+        "hidden_sheets": 0,
+        "hidden_target": 0,
+        "linked_tables": 0,
+        "missing": 0,
+        "original": "DO_NOT_FORWARD",
+        "other_sheets": 0,
+        "output_rows": 2,
+        "output_units": 13,
+        "reason": "exact-match",
+        "sheet_filter": false,
+        "stored": 2,
+        "stored_units": 13,
+        "target_rows": 2,
+        "unexpected": 0,
+        "unhidden": 2,
+        "unhidden_units": 13
+      },
+      "roster_sha256": "7c7f682b6afc2d1cf034d2c242664c143412afa17cab8f19f37b955420369706",
+      "workbook_sha256": "4116500c2109147a8815785ff0c195578264da2897867859304d23aa0eeaaa61"
+    },
+    "verified": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_47e4ce92d09046cb890176fa",
+      "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+      "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-5212fd16ab91676bf2e759ac7c819e0d46dabdae0182aeb5a5b521949fc46cc2",
+      "pack": {
+        "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+        "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc"
+      }
+    }
+  },
+  "stale": {
+    "topic": "view-state",
+    "hitId": "sha256-7b1757ca6704034a54ad8b407914af40310528f8037a9e9538213ac7f773696c",
+    "record": {
+      "case": "stale",
+      "extract_sha256": "733059df4284435620dd5a178cb3903b2b38f3d914b56c92d752374f7912175a",
+      "result": {
+        "candidate": "REVIEW_CSV",
+        "changed": 0,
+        "csv_sha256": "733059df4284435620dd5a178cb3903b2b38f3d914b56c92d752374f7912175a",
+        "extra_columns": 0,
+        "hidden": 0,
+        "hidden_columns_with_headers": 0,
+        "hidden_sheets": 0,
+        "hidden_target": 0,
+        "linked_tables": 0,
+        "missing": 0,
+        "original": "DO_NOT_FORWARD",
+        "other_sheets": 0,
+        "output_rows": 2,
+        "output_units": 13,
+        "reason": "exact-match",
+        "sheet_filter": true,
+        "stored": 3,
+        "stored_units": 44,
+        "target_rows": 2,
+        "unexpected": 0,
+        "unhidden": 3,
+        "unhidden_units": 44
+      },
+      "roster_sha256": "7c7f682b6afc2d1cf034d2c242664c143412afa17cab8f19f37b955420369706",
+      "workbook_sha256": "cd2b00fef027b89f2fd59dc76df55c5f86f2f63186c20249669ae6c5c69fc814"
+    },
+    "verified": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_c8c2157859c648fa8488fdbf",
+      "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+      "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-8044e5f2cc7ca373d10adec4c66533ce0d58b586f004f520873bbf3bd6bf9156",
+      "pack": {
+        "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+        "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc"
+      }
+    }
+  },
+  "formula": {
+    "topic": "roster-match",
+    "hitId": "sha256-6a70048fb34ca76e56b3fa4d04630f4dee2c211674d44e122be5271933cffcc7",
+    "record": {
+      "case": "formula",
+      "extract_sha256": null,
+      "result": {
+        "candidate": "HOLD",
+        "extra_columns": 0,
+        "hidden": 0,
+        "hidden_columns_with_headers": 0,
+        "hidden_sheets": 0,
+        "linked_tables": 0,
+        "original": "DO_NOT_FORWARD",
+        "other_sheets": 0,
+        "reason": "formula",
+        "review_row": 3,
+        "sheet_filter": false,
+        "stored": 2,
+        "unhidden": 2
+      },
+      "roster_sha256": "7c7f682b6afc2d1cf034d2c242664c143412afa17cab8f19f37b955420369706",
+      "workbook_sha256": "055cbb9a20046c86f0e34482be037fd866399a5d4cb389a97c57a6f29ca004b9"
+    },
+    "verified": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_a950990f73c14d37bc453970",
+      "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+      "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-a3f2a80fbd925fb77c7f49c79acaf24f397b61401c81d5e6d68a3e23d692e1f2",
+      "pack": {
+        "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+        "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc"
+      }
+    }
+  },
+  "replaced": {
+    "topic": "roster-match",
+    "hitId": "sha256-6a70048fb34ca76e56b3fa4d04630f4dee2c211674d44e122be5271933cffcc7",
+    "record": {
+      "case": "replaced",
+      "extract_sha256": null,
+      "result": {
+        "candidate": "HOLD",
+        "changed": 0,
+        "extra_columns": 0,
+        "hidden": 0,
+        "hidden_columns_with_headers": 0,
+        "hidden_sheets": 0,
+        "hidden_target": 0,
+        "linked_tables": 0,
+        "missing": 1,
+        "original": "DO_NOT_FORWARD",
+        "other_sheets": 0,
+        "reason": "roster-mismatch",
+        "sheet_filter": false,
+        "stored": 2,
+        "stored_units": 13,
+        "target_rows": 2,
+        "unexpected": 1,
+        "unhidden": 2,
+        "unhidden_units": 13
+      },
+      "roster_sha256": "7c7f682b6afc2d1cf034d2c242664c143412afa17cab8f19f37b955420369706",
+      "workbook_sha256": "e70bb5782128e1b4d6fd196f8e2c112bf81745837d9c0d7890ff4b873a467437"
+    },
+    "verified": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_4a1a5ed257034394b7ba804d",
+      "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+      "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-eba5d448968038c3ab5a99743c9fe82b6518cd88acbae74b6a21ef3409ca1365",
+      "pack": {
+        "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+        "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc"
+      }
+    }
+  },
+  "hidden-approved": {
+    "topic": "roster-match",
+    "hitId": "sha256-6a70048fb34ca76e56b3fa4d04630f4dee2c211674d44e122be5271933cffcc7",
+    "record": {
+      "case": "hidden-approved",
+      "extract_sha256": null,
+      "result": {
+        "candidate": "HOLD",
+        "changed": 0,
+        "extra_columns": 0,
+        "hidden": 1,
+        "hidden_columns_with_headers": 0,
+        "hidden_sheets": 0,
+        "hidden_target": 1,
+        "linked_tables": 0,
+        "missing": 0,
+        "original": "DO_NOT_FORWARD",
+        "other_sheets": 0,
+        "reason": "hidden-target",
+        "sheet_filter": false,
+        "stored": 2,
+        "stored_units": 13,
+        "target_rows": 2,
+        "unexpected": 0,
+        "unhidden": 1,
+        "unhidden_units": 8
+      },
+      "roster_sha256": "7c7f682b6afc2d1cf034d2c242664c143412afa17cab8f19f37b955420369706",
+      "workbook_sha256": "9798b3ab429160494e2a19a9da1dbd5d74da6b552e4ae15b7eff67c99ef64ef1"
+    },
+    "verified": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_51dcf660ca1d4c439fbecf48",
+      "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+      "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-e1626a8f4922f1a89cd3289c2de4dfd26d7b99d66177bdc89cfb75b031fae148",
+      "pack": {
+        "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+        "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc"
+      }
+    }
+  },
+  "duplicate": {
+    "topic": "roster-match",
+    "hitId": "sha256-6a70048fb34ca76e56b3fa4d04630f4dee2c211674d44e122be5271933cffcc7",
+    "record": {
+      "case": "duplicate",
+      "extract_sha256": null,
+      "result": {
+        "candidate": "HOLD",
+        "extra_columns": 0,
+        "hidden": 1,
+        "hidden_columns_with_headers": 0,
+        "hidden_sheets": 0,
+        "linked_tables": 0,
+        "original": "DO_NOT_FORWARD",
+        "other_sheets": 0,
+        "reason": "duplicate-shipment",
+        "review_row": 4,
+        "sheet_filter": false,
+        "stored": 3,
+        "unhidden": 2
+      },
+      "roster_sha256": "7c7f682b6afc2d1cf034d2c242664c143412afa17cab8f19f37b955420369706",
+      "workbook_sha256": "6a1647f2edff29e75176e52d20eab6c95c67bb967e398553f5e32a93d4006423"
+    },
+    "verified": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_dfa5967bec9540c098a11487",
+      "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+      "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-c0f191aa0e4602c1b0ddd6958f874d81cd8666e774a63c342661e62ab0aaa0d1",
+      "pack": {
+        "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+        "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc"
+      }
+    }
+  },
+  "unapplied": {
+    "topic": "narrow-output",
+    "hitId": "sha256-e2465d9a700404454ea7a3cb56b0939a4d82a1ff0017c444303ac95c6c09997a",
+    "record": {
+      "case": "unapplied",
+      "extract_sha256": "733059df4284435620dd5a178cb3903b2b38f3d914b56c92d752374f7912175a",
+      "result": {
+        "candidate": "REVIEW_CSV",
+        "changed": 0,
+        "csv_sha256": "733059df4284435620dd5a178cb3903b2b38f3d914b56c92d752374f7912175a",
+        "extra_columns": 0,
+        "hidden": 0,
+        "hidden_columns_with_headers": 0,
+        "hidden_sheets": 0,
+        "hidden_target": 0,
+        "linked_tables": 0,
+        "missing": 0,
+        "original": "DO_NOT_FORWARD",
+        "other_sheets": 0,
+        "output_rows": 2,
+        "output_units": 13,
+        "reason": "exact-match",
+        "sheet_filter": false,
+        "stored": 3,
+        "stored_units": 44,
+        "target_rows": 2,
+        "unexpected": 0,
+        "unhidden": 3,
+        "unhidden_units": 44
+      },
+      "roster_sha256": "7c7f682b6afc2d1cf034d2c242664c143412afa17cab8f19f37b955420369706",
+      "workbook_sha256": "961d54f6c9640c3f2eb69161d02e783b6cb903e17adbc85128e1fef047f1771a"
+    },
+    "verified": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_4210320b99b448d4a4c94e77",
+      "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+      "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-c018cb79d64843d43af086a79942f98f19b1efceebd15731cf200215c4d341f3",
+      "pack": {
+        "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+        "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc"
+      }
+    }
+  },
+  "split-quantity": {
+    "topic": "roster-match",
+    "hitId": "sha256-6a70048fb34ca76e56b3fa4d04630f4dee2c211674d44e122be5271933cffcc7",
+    "record": {
+      "case": "split-quantity",
+      "extract_sha256": null,
+      "result": {
+        "candidate": "HOLD",
+        "changed": 2,
+        "extra_columns": 0,
+        "hidden": 0,
+        "hidden_columns_with_headers": 0,
+        "hidden_sheets": 0,
+        "hidden_target": 0,
+        "linked_tables": 0,
+        "missing": 0,
+        "original": "DO_NOT_FORWARD",
+        "other_sheets": 0,
+        "reason": "quantity-mismatch",
+        "sheet_filter": false,
+        "stored": 2,
+        "stored_units": 13,
+        "target_rows": 2,
+        "unexpected": 0,
+        "unhidden": 2,
+        "unhidden_units": 13
+      },
+      "roster_sha256": "7c7f682b6afc2d1cf034d2c242664c143412afa17cab8f19f37b955420369706",
+      "workbook_sha256": "025f74d96bd6ea80484162d8fa909e4b016b626e16655466c7dd630029589d76"
+    },
+    "verified": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_8ea74ea1c0ac47c99fc41656",
+      "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+      "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-d66716afc7c25f0de04ba39f3bcfcc9363ed6b3ba7c838e2b203e44620b5f0c1",
+      "pack": {
+        "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+        "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc"
+      }
+    }
+  },
+  "boundary": {
+    "topic": "receipt-scope",
+    "hitId": "sha256-88de42a1ef57165b84035c53e2eb1e4f8adc4741243319b55c8a20c7fc68de9a",
+    "record": {
+      "benchmark": "fb6ff2ef0624eb389b43550091e070200825f77f5282b4c90620b5a500a6cc38",
+      "count": 12
+    },
+    "verified": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_0bbe76d80f244a51b678b677",
+      "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+      "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-4df3ef08fa0b80e39923d3bd4c94ca9874242dcc532452db3e90f28e44f5349b",
+      "pack": {
+        "byteSha256": "1dd83b0a529341bdbf82f52e3759f71a34f28113439780817cfb5e2ff0eb27d8",
+        "stateRoot": "sha256-0675030f15afeeb12a83ce4186838c968044cb0c2312a58a82ca9060b7b0f1dc"
+      }
+    }
+  }
+}
